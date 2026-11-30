@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<!-- Projek Web Pribadi: Promosi Kuliner Semarang -->
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jelajah Rasa Semarang</title>
+  <!-- CSS internal (opsional, hanya untuk mempercantik tampilan) -->
+  <style>
+    :root { --biru:#1F2A5A; --cabai:#C9302C; --kunyit:#F2B632; --kertas:#FBFAF7; --teks:#222; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:Segoe UI, Arial, sans-serif; background:var(--kertas); color:var(--teks); line-height:1.65; }
+    header { background:var(--biru); color:#fff; padding:56px 20px 36px; text-align:center; border-bottom:8px solid var(--kunyit); }
+    header h1 { font-family:Georgia, serif; font-size:clamp(2rem,6vw,3.4rem); margin:0 0 8px; }
+    header p { max-width:560px; margin:0 auto; }
+    nav { background:var(--kunyit); text-align:center; padding:10px; position:sticky; top:0; z-index:5; }
+    nav a { color:var(--biru); font-weight:700; text-decoration:none; margin:0 10px; display:inline-block; }
+    nav a:hover, nav a:focus { text-decoration:underline; }
+    main { max-width:960px; margin:0 auto; padding:20px; }
+    section { padding:28px 0; border-bottom:1px dashed #bbb; }
+    h2 { font-family:Georgia, serif; color:var(--biru); font-size:1.9rem; margin-top:0; }
+    h3 { color:var(--cabai); margin-bottom:4px; }
+    img { max-width:100%; height:auto; border-radius:10px; display:block; }
+    mark { background:var(--kunyit); padding:0 4px; }
+    .kartu { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:22px; }
+    .kartu article { background:#fff; border:2px solid var(--biru); border-radius:12px; padding:14px; }
+    table { width:100%; border-collapse:collapse; background:#fff; }
+    th, td { border:1px solid var(--biru); padding:8px 10px; text-align:left; }
+    th { background:var(--biru); color:#fff; }
+    form { background:#fff; border:2px solid var(--biru); border-radius:12px; padding:20px; max-width:520px; }
+    label { display:block; font-weight:700; margin-top:12px; }
+    input, textarea, select { width:100%; padding:8px; border:1px solid #888; border-radius:6px; font:inherit; }
+    button { margin-top:16px; background:var(--cabai); color:#fff; border:0; padding:10px 22px; font:inherit; font-weight:700; border-radius:6px; cursor:pointer; }
+    button:hover, button:focus { background:#9e2320; }
+    video, audio { width:100%; max-width:640px; }
+    footer { background:var(--biru); color:#fff; text-align:center; padding:20px; }
+    footer a { color:var(--kunyit); }
+  </style>
+</head>
+<body>
+
+  <!-- ===== HEADER (Heading h1) ===== -->
+  <header>
+    <h1>Jelajah Rasa Semarang</h1>
+    <p>Dari lumpia yang renyah sampai <strong>soto</strong> yang hangat, inilah kuliner <em>khas Kota Atlas</em> yang wajib kamu coba.</p>
+  </header>
+
+  <!-- ===== NAVIGASI (Link internal) ===== -->
+  <nav>
+    <a href="#tentang">Tentang</a>
+    <a href="#menu">Kuliner</a>
+    <a href="#daftar">Daftar &amp; Harga</a>
+    <a href="#media">Video &amp; Musik</a>
+    <a href="#ulasan">Ulasan</a>
+  </nav>
+
+  <main>
+
+    <!-- ===== TENTANG (Paragraf + Formatting teks) ===== -->
+    <section id="tentang">
+      <h2>Kenapa Kuliner Semarang?</h2>
+      <p>Semarang adalah kota pelabuhan tempat budaya <b>Jawa</b>, <i>Tionghoa</i>, dan <u>Belanda</u> bertemu. Hasilnya, makanan di sini punya rasa yang <strong>tidak ada di kota lain</strong>: manis, gurih, dan kaya rempah.</p>
+      <p>Halaman ini saya buat untuk <mark>mempromosikan kuliner Semarang</mark> kepada siapa saja yang berkunjung. Saya <em>sangat merekomendasikan</em> kamu mencoba semuanya!</p>
+      <!-- Komentar: bagian ini berisi pengenalan singkat tentang kota Semarang -->
+    </section>
+
+    <!-- ===== MENU UNGGULAN (Heading h3 + Gambar + Paragraf) ===== -->
+    <section id="menu">
+      <h2>Kuliner Unggulan</h2>
+      <!-- Ganti src gambar dengan foto asli, misalnya src="gambar/lumpia.jpg" -->
+      <div class="kartu">
+        <article>
+          <img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 260'%3E%3Crect width='400' height='260' fill='%23F2B632'/%3E%3Ctext x='200' y='145' font-size='38' text-anchor='middle' font-family='Georgia' fill='%231F2A5A'%3ELumpia%3C/text%3E%3C/svg%3E" alt="Lumpia Semarang" width="400" height="260">
+          <h3>Lumpia Semarang</h3>
+          <p>Kulit tipis berisi rebung, udang, dan ayam. Disantap dengan saus kental manis dan acar. Bisa <b>goreng</b> maupun <b>basah</b>.</p>
+        </article>
+        <article>
+          <img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 260'%3E%3Crect width='400' height='260' fill='%23C9302C'/%3E%3Ctext x='200' y='145' font-size='38' text-anchor='middle' font-family='Georgia' fill='%23fff'%3ETahu Gimbal%3C/text%3E%3C/svg%3E" alt="Tahu Gimbal" width="400" height="260">
+          <h3>Tahu Gimbal</h3>
+          <p>Tahu goreng, lontong, dan gimbal udang, disiram bumbu kacang dan kecap. Gurih manis dan mengenyangkan.</p>
+        </article>
+        <article>
+          <img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 260'%3E%3Crect width='400' height='260' fill='%231F2A5A'/%3E%3Ctext x='200' y='145' font-size='38' text-anchor='middle' font-family='Georgia' fill='%23F2B632'%3ESoto Bangkong%3C/text%3E%3C/svg%3E" alt="Soto Bangkong" width="400" height="260">
+          <h3>Soto Bangkong</h3>
+          <p>Kuah bening hangat dengan suwiran ayam, tauge, dan bawang goreng. Cocok untuk sarapan atau makan malam.</p>
+        </article>
+        <article>
+          <img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 260'%3E%3Crect width='400' height='260' fill='%23e9d8a6'/%3E%3Ctext x='200' y='145' font-size='38' text-anchor='middle' font-family='Georgia' fill='%231F2A5A'%3EWingko Babat%3C/text%3E%3C/svg%3E" alt="Wingko Babat" width="400" height="260">
+          <h3>Wingko Babat</h3>
+          <p>Kue pipih dari kelapa dan ketan, manis legit dan harum. Oleh-oleh paling dicari dari Semarang.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== DAFTAR (List ul, ol, li + Tabel) ===== -->
+    <section id="daftar">
+      <h2>Daftar &amp; Harga</h2>
+
+      <h3>Waktu Terbaik Menikmati</h3>
+      <ul>
+        <li>Lumpia: sore hingga malam hari</li>
+        <li>Soto Bangkong: pagi atau malam hari</li>
+        <li>Wingko Babat: kapan saja, ideal sebagai oleh-oleh</li>
+      </ul>
+
+      <h3>Urutan Wisata Kuliner Satu Hari</h3>
+      <ol>
+        <li>Sarapan soto hangat</li>
+        <li>Makan siang tahu gimbal</li>
+        <li>Camilan sore: lumpia goreng</li>
+        <li>Pulang membawa wingko babat</li>
+      </ol>
+
+      <h3>Perkiraan Harga</h3>
+      <!-- Harga hanya perkiraan dan bisa berbeda di tiap tempat -->
+      <table>
+        <tr>
+          <th>Kuliner</th>
+          <th>Rasa</th>
+          <th>Perkiraan Harga</th>
+        </tr>
+        <tr>
+          <td>Lumpia Semarang</td>
+          <td>Gurih manis</td>
+          <td>Rp 15.000 - 25.000</td>
+        </tr>
+        <tr>
+          <td>Tahu Gimbal</td>
+          <td>Gurih kacang</td>
+          <td>Rp 15.000 - 25.000</td>
+        </tr>
+        <tr>
+          <td>Soto Bangkong</td>
+          <td>Gurih segar</td>
+          <td>Rp 12.000 - 20.000</td>
+        </tr>
+        <tr>
+          <td>Wingko Babat</td>
+          <td>Manis legit</td>
+          <td>Rp 15.000 - 30.000</td>
+        </tr>
+      </table>
+    </section>
+
+    <!-- ===== VIDEO & AUDIO ===== -->
+    <section id="media">
+      <h2>Video &amp; Musik</h2>
+
+      <h3>Video Wisata Kuliner</h3>
+      <!-- Letakkan file video di folder "media" dengan nama kuliner.mp4 -->
+      <video controls poster="">
+        <source src="media/kuliner.mp4" type="video/mp4">
+        Browser kamu tidak mendukung tag video.
+      </video>
+
+      <h3>Musik Pengiring</h3>
+      <!-- Letakkan file audio di folder "media" dengan nama musik.mp3 -->
+      <audio controls>
+        <source src="media/musik.mp3" type="audio/mpeg">
+        Browser kamu tidak mendukung tag audio.
+      </audio>
+    </section>
+
+    <!-- ===== FORMULIR ===== -->
+    <section id="ulasan">
+      <h2>Bagikan Kuliner Favoritmu</h2>
+      <form action="#" method="get">
+        <label for="nama">Nama</label>
+        <input type="text" id="nama" name="nama" placeholder="Nama lengkap" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="nama@email.com" required>
+
+        <label for="favorit">Kuliner favorit</label>
+        <select id="favorit" name="favorit">
+          <option value="lumpia">Lumpia Semarang</option>
+          <option value="gimbal">Tahu Gimbal</option>
+          <option value="soto">Soto Bangkong</option>
+          <option value="wingko">Wingko Babat</option>
+        </select>
+
+        <label for="pesan">Ulasan</label>
+        <textarea id="pesan" name="pesan" rows="4" placeholder="Ceritakan pengalamanmu..."></textarea>
+
+        <button type="submit">Kirim Ulasan</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Jelajah Rasa Semarang. Dibuat dengan HTML.</p>
+    <p>Cari lokasi: <a href="https://www.google.com/maps/search/kuliner+semarang" target="_blank" rel="noopener">Kuliner Semarang di Google Maps</a></p>
+  </footer>
+
+</body>
+</html>
